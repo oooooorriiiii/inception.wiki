@@ -1,4 +1,8 @@
 # MySQL
+## 参考資料
+[Docker Official Image packaging for MariaDB - GitHub](https://github.com/MariaDB/mariadb-docker)
+
+## 説明
 
 WordPressを使用したブログの構築には，MySQLデータベースを使用することが多いです。MySQLデータベースを使用する場合，データベースのユーザの設定は次のようにすることが一般的です。
 
